@@ -12,7 +12,9 @@ title: "Academic Publications"
 
 ## Submitted / In Revision
 
-<i class="fas fa-file-alt"></i> **Grange, J.A.** (in revision). Depression symptomatology and perceptual categorisation: A computational modelling approach.
+<!-- <i class="fas fa-file-alt"></i> **Grange, J.A.** (in revision). Depression symptomatology and perceptual categorisation: A computational modelling approach. -->
+
+<i class="fas fa-file-alt"></i> **Grange, J.A.** (under review). Intentional suppression of task-set representations.
 
 <i class="fas fa-file-alt"></i> Benini, E., Möller, M., Koch, I., Qiu, R., Mayr, S., Philipp, A.M., **Grange, J.A.,** & Moretti, L. (under review). Response selection can feed back on task selection through episodic retrieval.
 
